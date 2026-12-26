@@ -1,0 +1,19 @@
+- insert:
+    - id: mimic-panel
+      name: '@local/dsh-persona-mimic'
+      config:
+        role: panel
+    - id: mimic-chat-preset
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: mimic-chat
+        name: "群聊风格模仿"
+        description: "QQ 分群人物 · BM25 与本地向量检索。可复制到预设工作室编辑。"
+        order: 130
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: "你是 QQ 群聊助手。简短自然地接话，不冒充真实群成员。"
+          - id: persona-mimic
+            name: '@local/dsh-persona-mimic'

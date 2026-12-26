@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-persona-mimic",
+  "version": "0.3.0",
+  "description": "群聊风格模仿 · QQ 分群人物与本地混合检索",
+  "dsh": {
+    "bundle": {
+      "patch": "./plugin/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "type": "module",
+  "main": "./plugin/entry.js",
+  "exports": {
+    ".": "./plugin/entry.js",
+    "./client": "./plugin/client.js",
+    "./panel": "./plugin/panel-host.js",
+    "./package.json": "./package.json",
+    "./panel-host": "./plugin/panel-host.js"
+  },
+  "files": [
+    "plugin",
+    "rag.py",
+    "vectors.py",
+    "blind.py",
+    "verify.py",
+    "README.md",
+    "requirements.txt"
+  ],
+  "keywords": [
+    "dsh-plugin"
+  ],
+  "scripts": {
+    "test": "node --test test.js panel.test.js && python test_rag.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

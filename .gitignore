@@ -1,0 +1,13 @@
+data/
+model/
+*.csv
+*.db*
+*.sqlite*
+*.jsonl
+config.json
+.env*
+*.tgz
+*.zip
+__pycache__/
+node_modules/
+.venv/
